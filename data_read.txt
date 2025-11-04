@@ -1,0 +1,6 @@
+//  archivo para lectura de data set
+
+<INICIO>
+1. leer datos del archivo asegurados.txt
+2. leer datos del archivo afiliados.txt
+<FIN>
