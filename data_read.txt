@@ -5,4 +5,5 @@
 2. leer datos del archivo afiliados_2024.txt
 3. leer datos de la BD Oracle - Clientes asegurados.
 4. leer datos de BD MongoDB - Clientes asegurados 2024
+5. leer de archivo excel cleintes asegurados 2024.
 <FIN>
